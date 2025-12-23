@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npm uninstall:*)",
+      "Bash(npx shadcn-vue@latest add:*)",
+      "Bash(cat:*)",
+      "Bash(del \"c:\\\\Users\\\\Yaroslav\\\\Desktop\\\\CogMarket\\\\app\\\\src\\\\vite-env.d.ts\")",
+      "Bash(dir /s /b \"c:\\\\Users\\\\Yaroslav\\\\Desktop\\\\CogMarket\\\\docker-compose*\")",
+      "Bash(dir /s /b \"c:\\\\Users\\\\Yaroslav\\\\Desktop\\\\CogMarket\\\\*.yml\")",
+      "Bash(findstr:*)"
+    ]
+  }
+}
